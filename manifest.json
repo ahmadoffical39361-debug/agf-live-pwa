@@ -3,7 +3,7 @@
   "name": "AGF LIVE",
   "short_name": "AGF LIVE",
   "description": "Mobile-first live broadcast deck and real-time YouTube streaming console for AGF LIVE.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#0D0D0F",
   "theme_color": "#0D0D0F",
@@ -15,5 +15,17 @@
   ],
   "orientation": "any",
   "dir": "ltr",
-  "lang": "en"
+  "lang": "en",
+  "icons": [
+    {
+      "src": "launchericon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "launchericon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }

@@ -1,0 +1,19 @@
+{
+  "id": "com.agflive.app",
+  "name": "AGF LIVE",
+  "short_name": "AGF LIVE",
+  "description": "Mobile-first live broadcast deck and real-time YouTube streaming console for AGF LIVE.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D0D0F",
+  "theme_color": "#0D0D0F",
+  "version": "1.0.0",
+  "categories": [
+    "entertainment",
+    "games",
+    "video"
+  ],
+  "orientation": "any",
+  "dir": "ltr",
+  "lang": "en"
+}
